@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="H&B Café-Bar - Your cozy neighborhood bar in Berlin Neukölln. Enjoy great drinks, atmosphere, and hospitality at Silbersteinstraße 2.">
+    <meta name="keywords" content="H&B Café-Bar, Berlin Bar, Neukölln Bar, Café Berlin, Drinks Berlin, Silbersteinstraße">
+    <meta name="author" content="H&B Café-Bar">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="H&B Café-Bar Berlin - Your Neighborhood Bar in Neukölln">
+    <meta property="og:description" content="Cozy café-bar in the heart of Berlin Neukölln. Great drinks, warm atmosphere, perfect for relaxing.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/source/location-1.jpg">
+
+    <title>H&B Café-Bar Berlin | Neighborhood Bar in Neukölln</title>
+
+    <!-- Preload critical assets -->
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="images/source/location-1.jpg" as="image">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/icons/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1 class="logo">H&B Café-Bar</h1>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Über Uns</a></li>
+                <li><a href="#offerings" class="nav-link">Angebot</a></li>
+                <li><a href="#gallery" class="nav-link">Galerie</a></li>
+                <li><a href="#location" class="nav-link">Standort</a></li>
+                <li><a href="#contact" class="nav-link">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">H&B Café-Bar</h1>
+            <p class="hero-subtitle animate-fade-in-delay">Ihr gemütlicher Treffpunkt in Berlin-Neukölln</p>
+            <div class="hero-buttons animate-fade-in-delay-2">
+                <a href="#offerings" class="btn btn-primary">Unser Angebot</a>
+                <a href="#location" class="btn btn-secondary">Besuchen Sie uns</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Willkommen bei H&B</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Ihre Bar im Herzen von Neukölln</h3>
+                    <p class="lead">
+                        H&B Café-Bar ist Ihr authentischer Treffpunkt in der lebendigen Nachbarschaft von Berlin-Neukölln.
+                        Wir bieten eine entspannte Atmosphäre, wo Sie sich mit Freunden treffen, einen Drink genießen
+                        oder einfach die lokale Kultur erleben können.
+                    </p>
+                    <p>
+                        Unsere Bar verbindet traditionelle Berliner Gastfreundschaft mit einem modernen, gemütlichen
+                        Ambiente. Ob Sie einen Kaffee am Morgen, ein erfrischendes Bier am Nachmittag oder einen
+                        Cocktail am Abend suchen – bei uns sind Sie herzlich willkommen.
+                    </p>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">☕</div>
+                            <h4>Qualität</h4>
+                            <p>Hochwertige Getränke & Service</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🏠</div>
+                            <h4>Atmosphäre</h4>
+                            <p>Gemütlich & einladend</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">👥</div>
+                            <h4>Gemeinschaft</h4>
+                            <p>Ihr Nachbarschaftstreff</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">📍</div>
+                            <h4>Lage</h4>
+                            <p>Zentral in Neukölln</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/source/location-1.jpg" alt="H&B Café-Bar Interior" loading="lazy">
+                    <div class="image-overlay">
+                        <div class="overlay-content">
+                            <h3>Besuchen Sie uns!</h3>
+                            <p>Silbersteinstraße 2, 12051 Berlin</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offerings Section -->
+    <section id="offerings" class="offerings section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Unser Angebot</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Genießen Sie unsere Auswahl an Getränken und mehr</p>
+            </div>
+            <div class="offerings-grid">
+                <div class="offering-card">
+                    <div class="card-icon">🍺</div>
+                    <h3>Biere & Craft Beer</h3>
+                    <p>Lokale und internationale Bierspezialitäten vom Fass und aus der Flasche</p>
+                    <ul class="offering-list">
+                        <li>Berliner Pilsner</li>
+                        <li>Craft Beer Auswahl</li>
+                        <li>Saisonale Spezialitäten</li>
+                        <li>Alkoholfreie Optionen</li>
+                    </ul>
+                </div>
+                <div class="offering-card">
+                    <div class="card-icon">🍷</div>
+                    <h3>Weine & Spirituosen</h3>
+                    <p>Erlesene Weine und klassische Cocktails für jeden Geschmack</p>
+                    <ul class="offering-list">
+                        <li>Rotwein & Weißwein</li>
+                        <li>Klassische Cocktails</li>
+                        <li>Premium Spirituosen</li>
+                        <li>Aperitifs & Digestifs</li>
+                    </ul>
+                </div>
+                <div class="offering-card">
+                    <div class="card-icon">☕</div>
+                    <h3>Kaffee & Erfrischungen</h3>
+                    <p>Perfekt für jeden Moment des Tages</p>
+                    <ul class="offering-list">
+                        <li>Espresso & Cappuccino</li>
+                        <li>Frische Säfte</li>
+                        <li>Limonaden & Softdrinks</li>
+                        <li>Heiße Schokolade</li>
+                    </ul>
+                </div>
+                <div class="offering-card">
+                    <div class="card-icon">🥨</div>
+                    <h3>Snacks & Kleinigkeiten</h3>
+                    <p>Kleine Leckereien zu Ihrem Getränk</p>
+                    <ul class="offering-list">
+                        <li>Berliner Brezeln</li>
+                        <li>Nüsse & Chips</li>
+                        <li>Käse & Oliven</li>
+                        <li>Tagesangebote</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Unsere Bar</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Eindrücke aus der H&B Café-Bar</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="exterior">
+                    <img src="images/source/location-1.jpg" alt="H&B Café-Bar Außenansicht" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Außenansicht</h4>
+                        <p>Silbersteinstraße 2</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="street">
+                    <img src="images/source/streetview-1.jpg" alt="Straßenansicht" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Straßenansicht</h4>
+                        <p>Im Herzen von Neukölln</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="location">
+                    <img src="images/source/streetview-2.jpg" alt="Umgebung" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Unsere Nachbarschaft</h4>
+                        <p>Lebendiges Berlin</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Besuchen Sie uns</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-card">
+                        <h3>📍 Adresse</h3>
+                        <p>
+                            <strong>H&B Café-Bar</strong><br>
+                            Silbersteinstraße 2<br>
+                            12051 Berlin<br>
+                            Deutschland
+                        </p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🚇 Anfahrt</h3>
+                        <p>
+                            <strong>U-Bahn:</strong> U7 Karl-Marx-Straße<br>
+                            <strong>Bus:</strong> M41, 171, 246<br>
+                            <strong>Auto:</strong> Parkplätze in der Nähe
+                        </p>
+                    </div>
+                    <div class="info-card">
+                        <h3>⏰ Öffnungszeiten</h3>
+                        <p>
+                            <strong>Montag - Sonntag</strong><br>
+                            Bitte rufen Sie an für<br>
+                            aktuelle Öffnungszeiten
+                        </p>
+                    </div>
+                    <div class="info-card cta-card">
+                        <h3>Kommen Sie vorbei!</h3>
+                        <p>Wir freuen uns auf Ihren Besuch</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=H%26B%20Caf%C3%A9-Bar&query_place_id=ChIJMeeU-p1PqEcRhWMZDRATFVI" target="_blank" rel="noopener" class="btn btn-primary">
+                            Auf Google Maps ansehen
+                        </a>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2429.8!2d13.4395!3d52.4744!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a84d9e9f94e731%3A0x521513101d19638!2sSilbersteinstrae%202%2C%2012051%20Berlin!5e0!3m2!1sde!2sde!4v1234567890"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="H&B Café-Bar Location Map">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kontakt</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Wir freuen uns von Ihnen zu hören</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Telefon</h3>
+                        <p><a href="tel:+4930" class="contact-link">Bitte besuchen Sie uns</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">✉️</div>
+                        <h3>E-Mail</h3>
+                        <p><a href="#contact" class="contact-link">Kommen Sie gerne vorbei</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Adresse</h3>
+                        <p>Silbersteinstraße 2<br>12051 Berlin</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Nachricht senden</h3>
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Nachricht *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Nachricht senden</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>H&B Café-Bar</h3>
+                    <p>Ihr gemütlicher Treffpunkt in Berlin-Neukölln</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p>Silbersteinstraße 2<br>12051 Berlin</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Folgen Sie uns</h4>
+                    <div class="social-links">
+                        <a href="https://www.google.com/maps/search/?api=1&query=H%26B%20Caf%C3%A9-Bar&query_place_id=ChIJMeeU-p1PqEcRhWMZDRATFVI" target="_blank" rel="noopener" class="social-link" title="Google Maps">
+                            <span class="social-icon">📍</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 H&B Café-Bar. Alle Rechte vorbehalten.</p>
+                <p class="footer-credit">Website erstellt mit ❤️ für Berlin</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <span>↑</span>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

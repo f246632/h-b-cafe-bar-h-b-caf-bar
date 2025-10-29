@@ -1,0 +1,192 @@
+{
+  "cafe_id": 333,
+  "name": "H&B Café-Bar",
+  "category": "Bar",
+  "address": {
+    "street": "Silbersteinstraße 2",
+    "city": "Berlin",
+    "postal_code": "12051",
+    "country": "Deutschland",
+    "full_address": "Silbersteinstraße 2, 12051 Berlin, Deutschland"
+  },
+  "contact": {
+    "phone": "Please visit us",
+    "email": "Visit in person",
+    "website": "https://f246632.github.io/333_H-B-Caf-e-Bar-h_b_caf_bar/"
+  },
+  "location": {
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=H%26B%20Caf%C3%A9-Bar&query_place_id=ChIJMeeU-p1PqEcRhWMZDRATFVI",
+    "google_place_id": "ChIJMeeU-p1PqEcRhWMZDRATFVI",
+    "coordinates": {
+      "lat": 52.4744,
+      "lng": 13.4395
+    },
+    "neighborhood": "Neukölln",
+    "public_transport": {
+      "u_bahn": "U7 Karl-Marx-Straße",
+      "bus": ["M41", "171", "246"]
+    }
+  },
+  "hours": {
+    "note": "Please call or visit for current opening hours",
+    "general": "Open daily"
+  },
+  "description": {
+    "short": "Your cozy neighborhood bar in Berlin-Neukölln",
+    "long": "H&B Café-Bar is your authentic meeting point in the vibrant neighborhood of Berlin-Neukölln. We offer a relaxed atmosphere where you can meet with friends, enjoy a drink, or simply experience the local culture. Our bar combines traditional Berlin hospitality with a modern, cozy ambiance.",
+    "tagline": "Ihr gemütlicher Treffpunkt in Berlin-Neukölln"
+  },
+  "features": [
+    {
+      "icon": "☕",
+      "title": "Quality",
+      "description": "High-quality drinks & service",
+      "title_de": "Qualität",
+      "description_de": "Hochwertige Getränke & Service"
+    },
+    {
+      "icon": "🏠",
+      "title": "Atmosphere",
+      "description": "Cozy & inviting",
+      "title_de": "Atmosphäre",
+      "description_de": "Gemütlich & einladend"
+    },
+    {
+      "icon": "👥",
+      "title": "Community",
+      "description": "Your neighborhood meeting point",
+      "title_de": "Gemeinschaft",
+      "description_de": "Ihr Nachbarschaftstreff"
+    },
+    {
+      "icon": "📍",
+      "title": "Location",
+      "description": "Central in Neukölln",
+      "title_de": "Lage",
+      "description_de": "Zentral in Neukölln"
+    }
+  ],
+  "offerings": [
+    {
+      "category": "Beer & Craft Beer",
+      "category_de": "Biere & Craft Beer",
+      "icon": "🍺",
+      "items": [
+        "Berliner Pilsner",
+        "Craft Beer Selection",
+        "Seasonal Specialties",
+        "Non-alcoholic Options"
+      ],
+      "items_de": [
+        "Berliner Pilsner",
+        "Craft Beer Auswahl",
+        "Saisonale Spezialitäten",
+        "Alkoholfreie Optionen"
+      ]
+    },
+    {
+      "category": "Wines & Spirits",
+      "category_de": "Weine & Spirituosen",
+      "icon": "🍷",
+      "items": [
+        "Red & White Wine",
+        "Classic Cocktails",
+        "Premium Spirits",
+        "Aperitifs & Digestifs"
+      ],
+      "items_de": [
+        "Rotwein & Weißwein",
+        "Klassische Cocktails",
+        "Premium Spirituosen",
+        "Aperitifs & Digestifs"
+      ]
+    },
+    {
+      "category": "Coffee & Refreshments",
+      "category_de": "Kaffee & Erfrischungen",
+      "icon": "☕",
+      "items": [
+        "Espresso & Cappuccino",
+        "Fresh Juices",
+        "Lemonades & Soft Drinks",
+        "Hot Chocolate"
+      ],
+      "items_de": [
+        "Espresso & Cappuccino",
+        "Frische Säfte",
+        "Limonaden & Softdrinks",
+        "Heiße Schokolade"
+      ]
+    },
+    {
+      "category": "Snacks & Bites",
+      "category_de": "Snacks & Kleinigkeiten",
+      "icon": "🥨",
+      "items": [
+        "Berlin Pretzels",
+        "Nuts & Chips",
+        "Cheese & Olives",
+        "Daily Specials"
+      ],
+      "items_de": [
+        "Berliner Brezeln",
+        "Nüsse & Chips",
+        "Käse & Oliven",
+        "Tagesangebote"
+      ]
+    }
+  ],
+  "images": {
+    "hero": "images/source/location-1.jpg",
+    "gallery": [
+      {
+        "url": "images/source/location-1.jpg",
+        "title": "Exterior View",
+        "title_de": "Außenansicht",
+        "description": "Silbersteinstraße 2",
+        "category": "exterior"
+      },
+      {
+        "url": "images/source/streetview-1.jpg",
+        "title": "Street View",
+        "title_de": "Straßenansicht",
+        "description": "In the heart of Neukölln",
+        "description_de": "Im Herzen von Neukölln",
+        "category": "street"
+      },
+      {
+        "url": "images/source/streetview-2.jpg",
+        "title": "Our Neighborhood",
+        "title_de": "Unsere Nachbarschaft",
+        "description": "Vibrant Berlin",
+        "description_de": "Lebendiges Berlin",
+        "category": "location"
+      }
+    ]
+  },
+  "social_media": {
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=H%26B%20Caf%C3%A9-Bar&query_place_id=ChIJMeeU-p1PqEcRhWMZDRATFVI",
+    "instagram": null,
+    "facebook": null,
+    "tripadvisor": null
+  },
+  "metadata": {
+    "created": "2025-10-25",
+    "last_updated": "2025-10-25",
+    "website_version": "1.0.0",
+    "data_sources": [
+      "Google Maps",
+      "Google Street View",
+      "Manual Research"
+    ],
+    "images_count": 3,
+    "sections": [
+      "Hero",
+      "About",
+      "Offerings",
+      "Gallery",
+      "Location",
+      "Contact"
+    ]
+  }
+}
